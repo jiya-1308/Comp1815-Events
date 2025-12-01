@@ -1,0 +1,14 @@
+[
+    {
+        "id": "v-1762633632062",
+        "name": "Test Venue",
+        "capacity": 100,
+        "location": "Test"
+    },
+    {
+        "id": "v-1762633759119",
+        "name": "Test Venue 2",
+        "capacity": 200,
+        "location": "Test Loc 2"
+    }
+]
