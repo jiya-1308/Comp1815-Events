@@ -20,9 +20,7 @@ class MainView(private val ctx: AppContext) : BorderPane() {
     init {
 
         /**
-         * ===============================
          *         MENU BAR (TOP)
-         * ===============================
          */
         val menuBar = MenuBar().apply {
 
@@ -96,9 +94,7 @@ class MainView(private val ctx: AppContext) : BorderPane() {
 
 
         /**
-         * ===============================
          *            TAB PANE
-         * ===============================
          * Contains all application features.
          * Each feature is a separate view class.
          */
@@ -137,9 +133,7 @@ class MainView(private val ctx: AppContext) : BorderPane() {
 
 
         /**
-         * ===============================
          *         LAYOUT STRUCTURE
-         * ===============================
          */
         top = menuBar       // Menu bar at top
         center = tabs       // Tabs in the center
