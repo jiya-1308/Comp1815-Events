@@ -10,5 +10,11 @@
         "name": "Test Venue 2",
         "capacity": 200,
         "location": "Test Loc 2"
+    },
+    {
+        "id": "v-1764685770436",
+        "name": "Jiya",
+        "capacity": 120,
+        "location": "London"
     }
 ]

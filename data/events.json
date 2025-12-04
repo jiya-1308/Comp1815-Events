@@ -7,5 +7,14 @@
         "endTime": "11:00",
         "venueId": "v-1762633632062",
         "capacity": 150
+    },
+    {
+        "id": "e-1764685813597",
+        "title": "Diwali",
+        "date": "2025-12-03",
+        "startTime": "10:00",
+        "endTime": "11:00",
+        "venueId": "v-1764685770436",
+        "capacity": 150
     }
 ]
