@@ -29,8 +29,6 @@ comp1815-events/
 ├── gradlew
 └── gradlew.bat
 
-markdown
-Copy code
 
 ---
 
