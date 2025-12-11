@@ -1,4 +1,4 @@
-# COMP1815 Event Planning Application (Kotlin + Scala)
+# Event Planning Application (Kotlin + Scala)
 
 This repository contains the *Event Planning Application* developed for the COMP1815 – JVM Programming Languages module. It is a *multi-module Gradle project* built using Kotlin for core application logic, GUI, and JSON persistence, and Scala for functional algorithms such as Slot Finding and basic Event Scheduling.
 
